@@ -1,0 +1,172 @@
+/* ==========================
+   RESET / BASE
+========================== */
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+}
+
+body {
+    margin-bottom: 25px;
+}
+
+* {
+    margin: 0;   /* supprime marges par défaut */
+    padding: 0;  /* supprime paddings par défaut */
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;  /* empêche les images de dépasser leur conteneur */
+    height: auto;     /* conserve les proportions des images */
+}
+
+/* ==========================
+   HEADER
+========================== */
+header {
+    text-align: center;
+    background: radial-gradient(ellipse at bottom, #9c00da 0%, #090a0f 100%);
+    color: white;
+    padding: 30px;
+}
+
+.title-studio {
+    font-size: 55px;
+}
+
+.description {
+    margin-top: 4px;
+    font-size: 18px;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+nav ul {
+    margin-top: 23px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    font-size: 19.5px;
+}
+
+.bm { 
+    color: inherit;           /* garde la couleur du texte parent */
+    text-decoration: none;    /* enlève le soulignement */
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.bm:hover {
+    color: #ebb7ff;
+    transform: translateY(-8px) scale(2);
+    font-size: 28px;
+}
+
+/* ==========================
+   SECTION JEUX
+========================== */
+#jeux {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.jeux {
+    display: flex;
+    flex-wrap: wrap;          /* permet le retour à la ligne */
+    justify-content: center;  /* centre les cartes */
+    gap: 20px;      
+    padding-top: 20px;          /* espace entre les cartes */
+}
+
+.jeux-card {
+    position: relative; 
+    z-index: 1;
+    text-align: center;
+    background: radial-gradient(ellipse at center, #9c00da 0%, #090a0f 100%);
+    padding: 15px;
+    min-height: 350px;
+    border-radius: 12px;
+    width: 300px;
+    color: white;
+    box-shadow: 7px 5px 6px rgba(0, 0, 0, 0.336);
+    transition: transform 0.2s ease-in, box-shadow 0.3s ease-in;
+}
+
+.jeux-card:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 16px 12px 14px rgba(0, 0, 0, 0.5); /* ombre plus prononcée */
+}
+
+.img-game {
+    border-radius: 15px;
+    width: 100%;
+    height: auto;
+}
+
+.title-game {
+    color: #ffd1f5;
+}
+
+/* ==========================
+   ACCUEIL
+========================== */
+.accueil .accueil-des {
+    text-align: center;
+    font-size: 25px;
+    color: #000;
+    max-width: 800px;        /* largeur max sur grand écran */
+    margin: 40px auto;        /* centre horizontalement et ajoute marge verticale */
+    padding: 20px;
+    transition: ease 2s all;
+
+}
+
+.img-acc {
+    display: block;
+    margin: 20px auto 0 auto; /* centre l'image et ajoute margin top */
+    width: 150px;
+    height: auto;
+    cursor: pointer; /* montre que c'est cliquable */
+    transition: transform 2s ease-in-out;
+}
+/* ==========================
+   Evenement
+========================== */
+
+.nothing-for-moment {
+    text-align: center;
+    font-size: 60px;
+    color: #292929b0;
+    max-width: 800px;        /* largeur max sur grand écran */
+    margin: 40px auto;        /* centre horizontalement et ajoute marge verticale */
+    padding: 20px;
+}
+
+
+/* ==========================
+   Projet Futur
+========================== */
+
+.statut {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background-color: #ffae00; /* couleur violette = en développement */
+  font-size: 0.9em;
+  margin-top: 8px;
+}
+
+.statut.concept {
+  background-color: #ff0000; /* jaune = en concept */
+}
+
+.statut.termine {
+  background-color: #00c853; /* vert = terminé (optionnel si tu veux l’ajouter plus tard) */
+}
+
+
